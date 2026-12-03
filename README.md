@@ -168,14 +168,6 @@ No RTM real, usando a refletividade do modelo de velocidade como gabarito aproxi
 - **Validação não independente:** treino e validação usam recortes do mesmo modelo Overthrust (regiões de X distintas) e o RTM real foi migrado a partir desse mesmo modelo.
 - O gabarito do dado real (refletividade do modelo) é aproximado, e a correlação é calculada apenas na região iluminada.
  
-## Próximos passos
- 
-1. Simular modelagem + RTM-Poynting em sub-regiões e usar esses pares no treino.
-2. Usar os *angle gathers* (Z, X, Y, θ): 2–4 sub-empilhamentos (ex.: 0–20°, 20–40°, 40–60°) como canais de entrada.
-3. Modelar artefatos típicos do Poynting (multicaminhos, cáusticas, *footprint* de aquisição, halo do *mute*).
-4. Validar no dado real sem gabarito: espectro f-k, coerência/semblance e variação de amplitude dos refletores.
-5. Robustez: *test-time augmentation* com flips e 2–3 sementes para estimar incerteza.
-6. Capacidade: `BASE_FILTROS` 24/32, `PESO_GRAD` entre 0 e 1 e patches 96³.
  
  
  
