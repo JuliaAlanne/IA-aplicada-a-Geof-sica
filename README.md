@@ -88,12 +88,7 @@ Os dados utilizados estão incluídos neste repositório.
    - `melhor_modelo_3dunet.pt`: pesos com menor perda de validação;
    - `rtm_limpa_3dunet.bin`: volume processado, no mesmo layout da entrada.
  
-Para ler o resultado em Python:
- 
-```python
-import numpy as np
-vol = np.fromfile("rtm_limpa_3dunet.bin", dtype=np.float32).reshape((101, 201, 201), order="F")
-```
+
  
 ## Configuração
  
